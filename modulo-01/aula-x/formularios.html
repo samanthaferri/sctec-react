@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="formulario.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="" class="formulario">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" placeholder="nome" />
+
+      <label for="email">Email:</label>
+      <input type="email" name="email" id="email" placeholder="email" />
+
+      <label for="password">Senha:</label>
+      <input type="password" name="senha" id="password" placeholder="senha" />
+
+      <label for="idade">Idade:</label>
+      <input type="number" name="idade" min="18" max="100" id="idade" placeholder="número" />
+
+      <label for="date">Data:</label>
+      <input type="date" name="nascimento" id="date" />
+
+      <label for="telefone">Telefone:</label>
+      <input type="tel" name="telefone" placeholder="(11)11111-8851" id="telefone" />
+
+      <!-- Várias opções podem ser marcadas -->
+      <input type="checkbox" id="ofertas" name="ofertas" value="sim" />
+      <label for="ofertas">Quero receber ofertas durante a Copa</label>
+
+      <!-- Apenas UMA opção do grupo -->
+      <input type="radio" id="plano-mensal" name="plano" value="mensal" />
+      <label for="plano-mensal">Plano Mensal</label>
+      <input type="radio" id="plano-anual" name="plano" value="anual" />
+      <label for="plano-anual">Plano Anual</label>
+
+      <!--       select e option: dropdown, lista suspensa -->
+      <label for="cidade">Cidade-sede:</label>
+      <select id="cidade" name="cidade">
+        <option value="">Selecione...</option>
+        <option value="cdmx">Cidade do México</option>
+        <option value="ny">Nova York</option>
+        <option value="la">Los Angeles</option>
+        <option value="toronto">Toronto</option>
+      </select>
+
+      <label for="mensagem">Observações:</label>
+      <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+
+      <button type="submit">Enviar</button>
+      <button type="reset">Resetar</button>
+    </form>
+  </body>
+</html>

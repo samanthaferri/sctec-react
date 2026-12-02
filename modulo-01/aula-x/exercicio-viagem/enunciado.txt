@@ -1,0 +1,13 @@
+Cenário: A Black Friday está chegando e a agência ViajeBem, que vende pacotes de
+viagem, está perdendo clientes no atendimento por e-mail. Você foi contratado(a) para
+criar a página de orçamento de pacotes do site. Sugestão: crie um repositório para
+guardar esse exercício, vamos evoluir esse exemplo no decorrer da semana.
+1. Nome completo, e-mail e telefone (tipos corretos, todos com label)
+2. Destino — lista suspensa com pelo menos 5 opções (exemplos: Cancún, Fortaleza,
+Natal, Nova York, Miami, Buenos Aires, Paris, Edimburgo, Londres, Amsterdam,
+Tóquio…)
+3. Tipo de pacote — escolha única entre Econômico, Conforto e Premium
+4. Extras — escolha múltipla (tours guiados, seguro viagem, traslado)
+5. Data de ida e data de volta
+6. Campo de observações
+7. Botão "Solicitar orçamento" e campos obrigatórios marcados com required
