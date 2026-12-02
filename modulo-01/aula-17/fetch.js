@@ -1,0 +1,3 @@
+/* 
+o Fetch ocupa o lugar do setTimeout
+*/
