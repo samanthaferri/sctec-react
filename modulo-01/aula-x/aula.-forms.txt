@@ -1,0 +1,57 @@
+TAG FORM: agrupa os campos que pertencem ao mesmo envio
+● Dá ao navegador comportamentos prontos: envio, validação, tecla Enter
+
+SINTAXE FORM
+● action: para onde os dados seriam enviados (um servidor)
+● method: como seriam enviados (get/post)
+● No nosso curso, quem vai tratar os dados é o JavaScript — conversa com servidor
+vem mais adiante
+
+LABEL E INPUT
+● O for do label aponta para o id do input — eles ficam conectados
+● Clicar no rótulo foca o campo (área de clique maior)
+● Leitores de tela anunciam o rótulo certo — acessibilidade
+
+ATRIBUTO NAME
+● id identifica o elemento na página (para o CSS e o JS)
+● name identifica o dado no envio do formulário
+● Essencial para agrupar radio e capturar valores
+
+TIPOS DE INPUT
+● text: livre · email: exige formato de e-mail · password: oculta caracteres
+● number: só números (com min/max) · date: abre calendário · tel: teclado numérico
+no celular
+● O tipo muda o teclado no celular e a validação que o navegador faz sozinho
+● checkbox: escolha múltipla, cada um independente
+● radio: escolha única — o mesmo name forma o grupo
+
+SELECT E OPTION: dropdown
+● Lista suspensa: economiza espaço quando há muitas opções
+● O value da option é o que o sistema recebe (pode ser diferente do texto — repare em
+cdmx)
+
+TEXTAREA
+● Texto longo, com várias linhas (mensagens, descrições, observações)
+● Diferente do input: tem tag de abertura e fechament
+
+BOTÕES: submit vs button
+● type="submit": dispara o envio do formulário
+● type="button": não envia nada — só executa o que o JS mandar
+● Um <button> sem type tem type="submit" por padrão; dentro de um <form>, isso
+dispara o envio (pegadinha clássica!)
+
+ATRIBUTOS ÚTEIS DE BOTÃO
+● placeholder: fica dentro do campo (não substitui o label!)
+● required: o navegador bloqueia o envio se estiver vazio
+● maxlength / minlength: limite de caracteres
+● value: valor inicial · disabled: campo travado
+
+FIELDSET E LEGEND
+● Agrupa campos relacionados com uma borda e um título
+
+ESTILIZANDO FORMULÁRIOS
+● Campos de formulário vêm com a "cara" do navegador
+● em projetos reais, o CSS resolve
+● seletores, display: flex, gap
+● Novidade de hoje: “pseudo classe” :focus — estilo aplicado quando o campo está
+selecionado (o usuário sabe onde está digitando)
