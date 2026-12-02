@@ -1,4 +1,4 @@
-/* 
+
 CSS
 é a linguagem utilizada para estilizar e dar formato a elementos de uma página web
 ● Existem 3 formas de aplicar o CSS: inline, <style>, arquivo externo .css
@@ -36,4 +36,3 @@ transparente.
 ● Border (Borda): Circunda o padding.
 ● Margin (Margem): Espaço em volta da borda,
 transparente.
-*/
