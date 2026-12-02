@@ -1,4 +1,3 @@
-/* 
 DOM (Document Object Model): é uma representação do seu HTML que o navegador cria na memória, em forma de árvore.
 
 O HTML é o projeto original. O navegador utiliza esse projeto para construir uma representação da página na memória, chamada DOM. 
@@ -14,12 +13,16 @@ O JavaScript pode modificar essa representação durante a execução, alterando
 <!-- defer = "espere o HTML carregar, depois execute o JS" -->
 <script src="script.js" defer></script>
 
+======================================================
+
 GET ELEMENT BY ID
 O getElementById seleciona um único elemento pelo seu atributo `id`. É o método mais direto e simples — como chamar alguém pelo nome. 
 É como um crachá de identidade:
 ● Cada pessoa em uma empresa tem um crachá com número único
 ● Se você pede "me traga o funcionário com crachá 42", vem exatamente aquela pessoa
 ● Não pode haver dois crachás iguais — assim como não pode haver dois `id` iguais no HTML
+
+======================================================
 
 QUERY SELECTOR
 O querySelector seleciona um único elemento usando qualquer seletor CSS. É mais flexível que
@@ -31,6 +34,41 @@ primeiro item da lista", "o primeiro h1 da página".
 
 ● querySelector : me traga o primeiro aluno da sala
 ● querySelectorAll : me traga a lista com TODOS os alunos da sala
+
+
+SINTAXE QUERY SELECTOR
+// Por id (com #, igual CSS)
+let elemento = document.querySelector("#meuId")
+// Por classe (com ., igual CSS)
+let elemento = document.querySelector(".minhaClasse")
+// Por tag
+let elemento = document.querySelector("p")
+// Combinando seletores (igual CSS!)
+let elemento = document.querySelector("div.destaque")
+let elemento = document.querySelector("#container > p)"
+
+● document.querySelector("seletor") Recebe um seletor CSS como string e retorna o
+**primeiro** elemento que corresponder.
+● Seletores CSS: Tudo que funciona no CSS funciona aqui — `#id`, `.classe`, `tag`, `div > p`, `ul
+li:first-child`, etc.
+● Retorna null: Se nenhum elemento corresponder ao seletor.
+● Só o primeiro: Mesmo que existam 10 elementos com a classe `.caixa`, retorna apenas o
+primeiro.
+
+QUERY SELECTOR ALL
+O querySelectorAll seleciona todos os elementos que correspondem ao seletor CSS. Em vez de
+trazer só o primeiro, traz uma lista completa. É como pedir a lista de chamada de uma turma:
+● querySelector : me traga o primeiro aluno da sala
+● querySelectorAll : me traga a lista com TODOS os alunos da sala
+● O resultado é um NodeList parecida com um array, pode ser percorrida com `forEach`
+
+let elementos = document.querySelectorAll(".minhaClasse")
+// Percorrendo todos os elementos encontrados
+elementos.forEach(function (elemento) {
+ console.log(elemento)
+})
+
+======================================================
 
 TEXT CONTENT
 O textContent é uma propriedade que permite ler ou alterar o texto puro de um elemento HTML.
@@ -47,4 +85,4 @@ você inserir <b>Olá</b>, o texto aparece em negrito na tela. É como uma impre
 ● O innerHTML é uma impressora — ele entende as "instruções" HTML e formata o resultado
 ● Se você manda imprimir <b>Olá</b>, sai Olá em negrito no papel
 
- */
+======================================================
